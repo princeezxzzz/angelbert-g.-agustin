@@ -1,0 +1,233 @@
+{
+  "_about": "This page is drawn by the Remix page engine from this file: index.html and src/main.ts are re-drawn from it on every build, so every change to the page is made HERE. Keep every section, scene and picture the page has unless the request asks to remove it, and never change a src, video or model (the platform made those files). Its signup form is DELIVERED: the page posts it to its own host (_site/signup), where the Remix platform keeps every entry — the email and the answers of a booking — for the owner of the page, who reads and exports them under \"Sign-ups\" in the menu of the app (submissions of the test drive are not kept). Sections (first a hero, last a signup): hero {layout cover|split|poster, kicker, title (\\n turns a line), lede, action, second, media, notes}, offer {layout ledger|plates|lead, title, intro, items [{name, detail, text, tags, price, unit, media}], action}, steps {layout rail|ladder, title, intro, steps [{name, text, time}]}, story {layout column|statement, title, paragraphs, media, signature}, voices {layout lead|row, title, quotes [{text, name, role}]}, facts {facts [{value, label}]}, faq {title, items [{q, a}]}, signup {title, text, field, button, promise, thanks}. Links are {label, href: \"#section-id\" or https}. direction holds the palette (#RRGGBB), type, shape sharp|soft|round, density airy|regular|dense, motion still|calm|lively.",
+  "lang": "en",
+  "name": "Angelbert G. Agustin",
+  "title": "Angelbert G. Agustin | Aspiring Web Developer",
+  "description": "Portfolio of Angelbert G. Agustin, a student and aspiring developer building web projects with Java, JavaScript, HTML and CSS.",
+  "subject": "person",
+  "direction": {
+    "language": "lusion",
+    "name": "Precise blue, student developer portfolio",
+    "palette": {
+      "paper": "#f3f7fd",
+      "surface": "#ffffff",
+      "ink": "#0b1b3a",
+      "muted": "#475a7c",
+      "line": "#d3def0",
+      "accent": "#1d4ed8",
+      "accentInk": "#ffffff"
+    },
+    "type": {
+      "display": "Sora",
+      "text": "Inter",
+      "displayWeight": 700,
+      "voice": "strong",
+      "tracking": -0.03
+    },
+    "shape": "soft",
+    "density": "regular",
+    "motion": "calm",
+    "color": "hyper",
+    "bands": [
+      "#0b1b3a",
+      "#1d4ed8",
+      "#e6eefb"
+    ]
+  },
+  "nav": [
+    {
+      "label": "About",
+      "href": "#about"
+    },
+    {
+      "label": "Skills",
+      "href": "#skills"
+    },
+    {
+      "label": "Projects",
+      "href": "#projects"
+    },
+    {
+      "label": "Education",
+      "href": "#education"
+    },
+    {
+      "label": "Contact",
+      "href": "#contact"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "hero",
+      "layout": "poster",
+      "title": "Angelbert\nG. Agustin",
+      "kicker": "Student / Aspiring Developer",
+      "lede": "Aspiring Developer building clean, interactive web experiences.",
+      "action": {
+        "label": "View projects",
+        "href": "#projects"
+      },
+      "second": {
+        "label": "Get in touch",
+        "href": "#contact"
+      }
+    },
+    {
+      "kind": "story",
+      "id": "about",
+      "layout": "column",
+      "paragraphs": [
+        "Hi! I am Angelbert G. Agustin, an aspiring web developer currently studying and building projects with Java, JavaScript, HTML, and CSS. I am driven by curiosity, problem solving, and the excitement of bringing new digital ideas to life."
+      ],
+      "title": "About",
+      "signature": "Angelbert G. Agustin",
+      "media": {
+        "src": "site/story-2.webp",
+        "alt": "Portrait placeholder, to be replaced with Angelbert's photo",
+        "paint": "an empty rounded portrait frame with a soft neutral silhouette-free blue gradient backdrop, studio light, clean and minimal, no person, no text",
+        "shape": "tall",
+        "w": 1200,
+        "h": 1800
+      }
+    },
+    {
+      "kind": "marquee",
+      "words": [
+        "Java",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "style": "band"
+    },
+    {
+      "kind": "showcase",
+      "id": "skills",
+      "title": "Skills",
+      "items": [
+        {
+          "name": "Java",
+          "detail": "Language I study and build with"
+        },
+        {
+          "name": "JavaScript",
+          "detail": "Interactive behaviour for the web"
+        },
+        {
+          "name": "HTML",
+          "detail": "Structure of every page"
+        },
+        {
+          "name": "CSS",
+          "detail": "Layout, colour and motion"
+        }
+      ],
+      "intro": "The languages I study and build with.",
+      "band": 0,
+      "enter": "wipe"
+    },
+    {
+      "kind": "offer",
+      "id": "projects",
+      "layout": "plates",
+      "title": "Projects",
+      "items": [
+        {
+          "name": "VaultX Banking System",
+          "detail": "Student project",
+          "text": "A student banking system project built while learning. Description and link are ready to be updated with the project's real details.",
+          "tags": [
+            "Student project",
+            "Java"
+          ],
+          "media": {
+            "src": "site/item-4-0.webp",
+            "alt": "Stylised blue vault door illustrating the VaultX project",
+            "paint": "a stylised vault door in cool blue steel with soft rim light, minimal, dark navy background, no text",
+            "shape": "wide",
+            "w": 1920,
+            "h": 1280
+          }
+        }
+      ],
+      "intro": "A student project I am building as I learn.",
+      "action": {
+        "label": "Open project",
+        "href": "#contact"
+      }
+    },
+    {
+      "kind": "timeline",
+      "id": "education",
+      "title": "Education & experience",
+      "items": [
+        {
+          "when": "Now",
+          "title": "Student",
+          "text": "Studying and practising Java, JavaScript, HTML and CSS."
+        },
+        {
+          "when": "Building",
+          "title": "VaultX Banking System",
+          "text": "A student project that puts what I learn into practice."
+        },
+        {
+          "when": "Next",
+          "title": "More projects",
+          "text": "Growing a body of clean, interactive web work."
+        }
+      ],
+      "intro": "Where I am on my path."
+    },
+    {
+      "kind": "offer",
+      "id": "reach",
+      "layout": "ledger",
+      "title": "Contact",
+      "intro": "Write to me by email or find me on Instagram.",
+      "items": [
+        {
+          "name": "Email",
+          "detail": "agustineangelbert@gmail.com",
+          "text": "The fastest way to reach me."
+        },
+        {
+          "name": "Instagram",
+          "detail": "@itszz_agstnbert",
+          "text": "Linked in the footer below."
+        }
+      ],
+      "action": {
+        "label": "Email me",
+        "href": "mailto:agustineangelbert@gmail.com"
+      }
+    },
+    {
+      "kind": "signup",
+      "id": "contact",
+      "title": "Let's talk",
+      "field": "Your email",
+      "button": "Send",
+      "thanks": "Thank you, your message is on its way.",
+      "text": "Questions, ideas or a project in mind? Send a message.",
+      "promise": "I will reply by email. You can also write directly to agustineangelbert@gmail.com.",
+      "ask": {
+        "name": "Your name",
+        "message": "Your message"
+      }
+    }
+  ],
+  "footer": {
+    "line": "Angelbert G. Agustin, Student / Aspiring Developer",
+    "links": [
+      {
+        "label": "Email agustineangelbert@gmail.com",
+        "href": "mailto:agustineangelbert@gmail.com"
+      },
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com./itszz_agstnbert?jplx=MTYzR2anl1MXluaA=="
+      }
+    ]
+  }
+}
